@@ -14,6 +14,8 @@
 
 This project is a note taker that can be used to write, save, and delete notes using a JSON database. Since the front end was pre-built, the project was a back end job using Node.js and Express.js, and tests were performed using Insomnia.
 
+Check out the app: https://express-note-taker-sterling.onrender.com
+
 ## Installation
 
 Clone project. Run the following line of code in your terminal to install all the needed packages: `npm install`
