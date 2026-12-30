@@ -12,7 +12,7 @@
 
 ## Project Description
 
-This project is a note taker that can be used to write, save, and delete notes using a JSON database. Since the front end was pre-built, the project was a back end job using Node.js and Express.js, and tests were performed using Insomnia. The app will also be deployed to Heroku.
+This project is a note taker that can be used to write, save, and delete notes using a JSON database. Since the front end was pre-built, the project was a back end job using Node.js and Express.js, and tests were performed using Insomnia.
 
 ## Installation
 
@@ -20,7 +20,7 @@ Clone project. Run the following line of code in your terminal to install all th
 
 ## Usage
 
-Once all the packages have been installed, open terminal and run the following code in command line : `node server.js`
+Once all the packages have been installed, open terminal and run the following code in command line : `node server.js` and then point your browser to http://localhost:3001.
 
 ## Demo: Watch the app in action!
 
